@@ -1,0 +1,19 @@
+# Projet Spot-me
+Le projet Spot-me permets de géolocaliser des évènements, des bons plans, des bonnes tables pour les partager avec une communauté. L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable. Cependant l'application sera utilisable avec un ordinateur de bureau.
+
+## Principales fonctionnalités
+- Créer un compte (visiteur)
+- S'authentifier (anonyme)
+- Modifier son mot de passe (spoter)
+- Aouter des spots (spoter)
+- Modifier des spots (spoter)
+- Supprimer des spots (spoter)
+- Accéder aux spots des autres utilisateurs (tout le monde)
+- Ajouter des spots en favoris (spoter)
+- Retrouver ses spots favoris (spoter)
+
+## Acteurs (rôles)
+- Utilisateur non enregistré (Visiteur) : un futur utilisateur qui n'a pas encore créé de compte
+- Utilisateur enregistré (Anonyme) : un utilisateur enregistré qui n'est pas authentifié
+- Spoter (enregistré) : un utilisateur authentifie et qui partage ses spots
+
