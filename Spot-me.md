@@ -1,3 +1,5 @@
+Le chef d'ouvre n'est pas un concours de start-up, pas une innovation, pas non plus un produit fini, pas même un MVP. C'est un prototype 
+
 # Projet Spot-me
 Le projet Spot-me permets de géolocaliser des évènements, des bons plans, des bonnes tables pour les partager avec une communauté. L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable. Cependant l'application sera utilisable avec un ordinateur de bureau.
 
@@ -8,6 +10,7 @@ Le projet Spot-me permets de géolocaliser des évènements, des bons plans, des
 - Aouter des spots (spoter)
 - Modifier des spots (spoter)
 - Supprimer des spots (spoter)
+- Consulter ses propres spots (spoter)
 - Accéder aux spots des autres utilisateurs (tout le monde)
 - Ajouter des spots en favoris (spoter)
 - Retrouver ses spots favoris (spoter)
@@ -17,3 +20,8 @@ Le projet Spot-me permets de géolocaliser des évènements, des bons plans, des
 - Utilisateur enregistré (Anonyme) : un utilisateur enregistré qui n'est pas authentifié
 - Spoter (enregistré) : un utilisateur authentifie et qui partage ses spots
 
+## Divers
+- Persona : utilisateur idéal avec son identité, culture, objectifs et frustrations
+- Benchmark, SWOT, MOSCOW
+- Gestion de projet
+- A partir du moment où des fonctionnalités sont détaillées : maquettage, charte graphique(couleurs, iconographie, polices)
