@@ -47,7 +47,7 @@ Le projet Spot-me permets de géolocaliser des évènements, des bons plans, des
 ![mld](https://github.com/kishrrk19/spot-me/assets/126274188/a57678b2-ecc6-4042-9a62-7dbe39248b42)
 
 ### Modèle Physique des Données (MPD)
-```
+```sql
 CREATE TABLE t_spots(
    spot_name VARCHAR(200),
    spot_lat DECIMAL(9,6),
@@ -55,5 +55,23 @@ CREATE TABLE t_spots(
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(60),
    CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
+);
+```
+
+## Implémentation de la base de données
+
+### Script DDL de la mise en place de la base de données
+```sql
+DROP TABLE IF EXISTS t_spots;
+
+CREATE TABLE t_spots(
+	id_spot INT GENERATED ALWAYS AS IDENTITY, --SERIAL
+	spot_name VARCHAR(200),
+	spot_lat DECIMAL(9,6),
+	spot_lng DECIMAL(9,6),
+	spot_desc VARCHAR(2000),
+	spot_img VARCHAR(60),
+	CONSTRAINT t_spots_pkey PRIMARY KEY(id_spot),
+	CONSTRAINT t_spots_ukey UNIQUE(spot_name, spot_lat, spot_lng)
 );
 ```
