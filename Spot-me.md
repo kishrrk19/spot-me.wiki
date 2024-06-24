@@ -40,7 +40,7 @@ Le projet Spot-me permets de géolocaliser des évènements, des bons plans, des
 | **Latitude** | Décimal | 9,6 | Oui | 48.862725 | 
 | **Longitude** | Décimal | 9,6 | Oui | 2.287592 |
 
-### Modèle Conceptuel des Données (MCD)
+### Modèle Conceptuel des Données (MCD) //image by Looping
 ![mcd](https://github.com/kishrrk19/spot-me/assets/126274188/b3d3703f-9fc6-41f2-9c66-e0539357439e)
 
 ### Modèle Logique des Données Relationnelle (MLD-R)
