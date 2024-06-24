@@ -75,3 +75,10 @@ CREATE TABLE t_spots(
 	CONSTRAINT t_spots_ukey UNIQUE(spot_name, spot_lat, spot_lng)
 );
 ```
+
+### Script DML d'initialisation des données
+```sql
+DELETE FROM t_spots;
+
+INSERT INTO t_spots(spot_name, spot_lat, spot_lng) VALUES ('Fontaine de Gros Caillou', 35.00000, 36.000003),('Fontaine de Champs de Mars', 35.00000, 36.000003);
+```
