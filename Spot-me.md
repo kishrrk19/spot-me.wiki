@@ -45,3 +45,15 @@ Le projet Spot-me permets de géolocaliser des évènements, des bons plans, des
 
 ### Modèle Logique des Données Relationnelle (MLD-R)
 ![mld](https://github.com/kishrrk19/spot-me/assets/126274188/a57678b2-ecc6-4042-9a62-7dbe39248b42)
+
+### Modèle Physique des Données (MPD)
+```
+CREATE TABLE t_spots(
+   spot_name VARCHAR(50),
+   spot_lat VARCHAR(50),
+   spot_lng VARCHAR(50),
+   spot_desc VARCHAR(50),
+   spot_img VARCHAR(50),
+   PRIMARY KEY(spot_name, spot_lat, spot_lng)
+);
+```
