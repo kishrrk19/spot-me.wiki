@@ -54,14 +54,23 @@ Le projet Spot-me permets de géolocaliser des évènements, des bons plans, des
 
 ### Modèle Physique des Données (MPD)
 ```sql
+CREATE TABLE t_categories(
+   category_name VARCHAR(100),
+   CONSTRAINT t_categories_pkey PRIMARY KEY(category_name)
+);
+
 CREATE TABLE t_spots(
    spot_name VARCHAR(200),
    spot_lat DECIMAL(9,6),
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(41),
-   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
+   category_name VARCHAR(100),
+   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng),
+   CONSTRAINT t_spots_categories_fkey FOREIGN KEY(category_name) REFERENCES t_categories(category_name)
 );
+
+
 ```
 
 ## Implémentation de la base de données
